@@ -1,0 +1,38 @@
+[
+  {
+    "_id": "k0sowexa37lq78d2bmdon",
+    "createdAt": "2026-07-07T16:09:48.977Z",
+    "updatedAt": "2026-07-07T16:09:48.977Z",
+    "name": "System Admin",
+    "email": "admin@interviewprep.com",
+    "password": "$2a$10$n.mn7jJLUKE0XmoUnpWvFuP0hwljfWsBs350Mv73y94hVrU/8cVxq",
+    "role": "admin"
+  },
+  {
+    "_id": "bk2v785k3g8mjqu67neiln",
+    "createdAt": "2026-12-08T03:08:27.378Z",
+    "updatedAt": "2026-12-08T03:08:27.378Z",
+    "name": "Alex ",
+    "email": "Alex@gmail.com",
+    "password": "$2a$10$igA2DCZ/S8pYGR/Q.koTUOk8kWBc/R9FbCv5MOFRCIAwxAkZVBsH6",
+    "role": "student"
+  },
+  {
+    "_id": "49a2wv02nwo7g5ocjbatqp",
+    "createdAt": "2026-12-08T11:36:57.253Z",
+    "updatedAt": "2026-12-08T11:36:57.253Z",
+    "name": "Alex",
+    "email": "alex@gmail.com",
+    "password": "$2a$10$425vn6nzoo/Px4r5TpW46uLlrHwZbs4mL5zkrqEsMg0MGZ.lF0qb6",
+    "role": "student"
+  },
+  {
+    "_id": "6bdxeholfie0weiyc90m61",
+    "createdAt": "2026-12-08T11:39:18.857Z",
+    "updatedAt": "2026-12-08T11:39:18.857Z",
+    "name": "shanu",
+    "email": "shanu@gmail.com",
+    "password": "$2a$10$H3oOQWgRpo62lwHKz7xLi.mI5eXxVILgClcFgV5tFBNF9.EMsFzfy",
+    "role": "admin"
+  }
+]

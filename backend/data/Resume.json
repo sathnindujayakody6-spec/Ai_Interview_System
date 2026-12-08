@@ -1,0 +1,305 @@
+[
+  {
+    "_id": "a4zmzgoyt992hkz5wi5ov",
+    "createdAt": "2026-12-08T03:10:04.752Z",
+    "updatedAt": "2026-12-08T03:10:04.752Z",
+    "userId": "bk2v785k3g8mjqu67neiln",
+    "fileName": "Senior-Software-Engineer-CV-Sample.jpg",
+    "missingSections": [],
+    "skills": [
+      "Javascript",
+      "Java"
+    ],
+    "experienceLevel": "Senior Level",
+    "grammarIssues": [
+      "Missing ending punctuation in sentences.",
+      "Ensure personal pronoun 'I' is capitalized."
+    ],
+    "feedback": [
+      "Add more technical keywords to pass automated ATS screening filters."
+    ],
+    "score": 94
+  },
+  {
+    "_id": "mi0m44f9r5ykibpfjbyd8",
+    "createdAt": "2026-12-08T11:33:23.588Z",
+    "updatedAt": "2026-12-08T11:33:23.588Z",
+    "userId": "8pib9yl7v495583ruxqyn9",
+    "fileName": "Senior-Software-Engineer-CV-Sample.jpg",
+    "missingSections": [
+      "Professional Summary",
+      "Technical Skills Section",
+      "Achievements",
+      "Certifications",
+      "References"
+    ],
+    "skills": [
+      "Java",
+      "JavaScript",
+      "Android",
+      "PHP",
+      "Oracle",
+      "JSON",
+      "Google Maps",
+      "Analytics",
+      "SQL"
+    ],
+    "experienceLevel": "Senior Level",
+    "grammarIssues": [
+      "Spelling errors such as \"Enginner\" instead of \"Engineer\" and \"Afdroid\" instead of \"Android\".",
+      "Inconsistent capitalization and formatting (e.g., \"Senior software Enginner\" vs. \"Senior Software Enginner\").",
+      "Run‑on sentences and fragmented phrases in the Summary section.",
+      "Missing punctuation and excessive use of ellipses and dashes.",
+      "Misplaced or unclear contact information (e.g., \"H H CONTACT\" and random symbols).",
+      "Unclear project descriptions with mixed languages and broken sentences."
+    ],
+    "feedback": [
+      "Reformat the resume into a clean, professional layout with distinct sections and consistent styling.",
+      "Replace all misspellings and ensure correct terminology (Engineer, Android, etc.).",
+      "Rewrite the Summary to be concise, focused on achievements and value proposition.",
+      "Add a dedicated Technical Skills section listing languages, frameworks, tools, and databases.",
+      "Include measurable accomplishments in each experience entry (e.g., reduced load time by 30%).",
+      "Add a Projects section with clear titles, technologies used, and outcomes.",
+      "Consider adding Certifications, Awards, or Volunteer work to strengthen the profile.",
+      "Ensure all dates are formatted uniformly and align to the right for readability.",
+      "Proofread for grammar, punctuation, and consistency before final submission."
+    ],
+    "score": 70
+  },
+  {
+    "_id": "ilyc5kpq1afhzy897mc8ee",
+    "createdAt": "2026-12-08T11:37:16.624Z",
+    "updatedAt": "2026-12-08T11:37:16.624Z",
+    "userId": "49a2wv02nwo7g5ocjbatqp",
+    "fileName": "Senior-Software-Engineer-CV-Sample.jpg",
+    "missingSections": [
+      "Professional Summary",
+      "Skills Section",
+      "Achievements/Results",
+      "Certifications",
+      "References"
+    ],
+    "skills": [
+      "Java",
+      "JavaScript",
+      "Oracle",
+      "PHP",
+      "JSON",
+      "Android",
+      "Google Maps",
+      "Push notifications",
+      "Analytics",
+      "Web services"
+    ],
+    "experienceLevel": "Senior Level",
+    "grammarIssues": [
+      "Spelling errors such as \"ENGINNER\" instead of \"ENGINEER\", \"Afdroid\" instead of \"Android\", \"offcial\" instead of \"official\", \"Sceicne\" instead of \"Science\", \"ee\" instead of \"a\".",
+      "Inconsistent formatting of dates and company names (e.g., \"Jun 2017 - Present —— Infosys Technologies JavaScript\" is confusing).",
+      "Missing punctuation and capitalization in the summary paragraph (e.g., \"knowledge of work place\" should be \"workplace\").",
+      "Unclear and incomplete sentences in the project descriptions (e.g., \"This isan Afdroid mobile application for CEBU Pacific Airlines...\" lacks proper structure).",
+      "Contact information is cluttered and contains errors (e.g., \"Q Chicago, lllinois, US\" and \"in linkedin.com/resumekraft\" without a proper URL).",
+      "The summary section reads more like a personal statement than a professional summary, making it difficult to assess qualifications quickly."
+    ],
+    "feedback": [
+      "Clean up the contact section: use a clear format with email, phone, city, and a proper LinkedIn URL (https://linkedin.com/in/yourname).",
+      "Correct all spelling and grammar mistakes; consider having a professional proofread the document.",
+      "Replace the vague summary with a concise professional summary that highlights key achievements, years of experience, and core competencies.",
+      "Add a dedicated Skills section listing technical and soft skills in bullet points for easy scanning.",
+      "Quantify project results (e.g., \"increased user engagement by 25%\" or \"reduced load time by 30%\") to demonstrate impact.",
+      "Standardize the experience formatting: Company – Role – Dates – Key responsibilities/achievements in bullet points.",
+      "Include a section for certifications, awards, or notable accomplishments if applicable.",
+      "Add a brief achievements or results section under each role to showcase measurable outcomes.",
+      "Ensure consistent use of capitalization and punctuation throughout the document.",
+      "Consider using a modern resume template that groups information into clear, labeled sections."
+    ],
+    "score": 45
+  },
+  {
+    "_id": "gs9335lkfg963e6wt0bw1c",
+    "createdAt": "2026-12-08T12:04:33.256Z",
+    "updatedAt": "2026-12-08T12:04:33.256Z",
+    "userId": "bk2v785k3g8mjqu67neiln",
+    "fileName": "Senior-Software-Engineer-CV-Sample.jpg",
+    "missingSections": [
+      "Professional Summary",
+      "Technical Skills",
+      "Certifications",
+      "Achievements",
+      "Awards",
+      "Volunteer Experience",
+      "References"
+    ],
+    "skills": [
+      "Java",
+      "JavaScript",
+      "Oracle",
+      "Android",
+      "PHP",
+      "JSON",
+      "Google Maps",
+      "Push Notifications",
+      "Analytics",
+      "SQL"
+    ],
+    "experienceLevel": "Senior Level",
+    "grammarIssues": [
+      "Correct misspellings such as \"Enginner\" to \"Engineer\", \"Afdroid\" to \"Android\", \"offcial\" to \"official\", \"enrolment\" to \"enrollment\", remove stray numbers like \"e0000\" and \"e000\".",
+      "Use consistent capitalization for section headers and titles.",
+      "Remove stray symbols and formatting artifacts (e.g., \"—_—\", \"——\", \"——\", \"——\").",
+      "Write the summary in complete sentences and avoid filler words.",
+      "Format responsibilities and achievements as bullet points with action verbs.",
+      "Ensure dates are in a consistent format (e.g., \"Jun 2017 – Present\").",
+      "Quantify achievements where possible (e.g., \"increased performance by 20%\").",
+      "Proofread for grammatical errors and typos.",
+      "Use a professional email address and clean contact information."
+    ],
+    "feedback": [
+      "Reformat the resume into clean, clearly labeled sections with consistent styling.",
+      "Add a concise Professional Summary that highlights key achievements and career goals.",
+      "Create a dedicated Technical Skills section listing languages, frameworks, and tools.",
+      "Include any certifications, training, or courses completed.",
+      "Add measurable achievements in the Experience section using action verbs and metrics.",
+      "Use bullet points for responsibilities and accomplishments for readability.",
+      "Ensure all dates and company names are spelled correctly and consistently formatted.",
+      "Proofread the document to eliminate typos, misspellings, and grammatical errors.",
+      "Add a References section or note that references are available upon request.",
+      "Consider using a professional email address and a clean contact layout."
+    ],
+    "score": 45
+  },
+  {
+    "_id": "mzhgvmh2t8c96gh3r12n3",
+    "createdAt": "2026-12-08T12:09:49.011Z",
+    "updatedAt": "2026-12-08T12:09:49.011Z",
+    "userId": "bk2v785k3g8mjqu67neiln",
+    "fileName": "Senior-Software-Engineer-CV-Sample.jpg",
+    "missingSections": [
+      "Professional Summary",
+      "Achievements",
+      "Certifications",
+      "Awards",
+      "Volunteer Experience",
+      "References"
+    ],
+    "skills": [
+      "Java",
+      "JavaScript",
+      "Oracle",
+      "PHP",
+      "JSON",
+      "Android",
+      "Google Maps",
+      "Analytics",
+      ".NET"
+    ],
+    "experienceLevel": "Senior Level",
+    "grammarIssues": [
+      "Misspelled \"Engineer\" as \"Enginner\" throughout the document",
+      "Incorrect capitalization and spacing in \"Senior Software Enginner\"",
+      "Sentence fragments in the Summary section (e.g., \"to expose myself to the industrial environment with a view to acquire some knowledge of work place, work processes, professional responsibilities and ethics\")",
+      "Unclear and poorly structured project descriptions (e.g., \"This isan Afdroid mobile application for CEBU Pacific Airlines\")",
+      "Typos such as \"offcial\" instead of \"official\" and \"Sceicne\" instead of \"Science\"",
+      "Inconsistent use of tense and punctuation in the Experience section",
+      "Missing periods after bullet points in the Projects section",
+      "Inadequate spacing and line breaks causing readability issues",
+      "Redundant repetition of \"Senior Software Enginner\" in multiple places",
+      "Inconsistent formatting of dates and company names"
+    ],
+    "feedback": [
+      "Rewrite the Summary to be concise, action‑oriented, and tailored to the target role; include measurable achievements",
+      "Standardize the formatting of the Experience section: company name, role, dates, and bullet points with consistent tense",
+      "Correct all spelling and grammatical errors; consider a professional proofreader or grammar tool",
+      "Add a dedicated Skills section with clear categories (e.g., Programming Languages, Frameworks, Databases, Tools) and list only relevant, up‑to‑date technologies",
+      "Include a Projects section with clear titles, brief descriptions, and quantifiable outcomes (e.g., \"Increased user engagement by 20%\")",
+      "Add Certifications or Courses that demonstrate continuous learning (e.g., AWS Certified Developer, Oracle Certified Professional)",
+      "Provide a brief Achievements or Awards section if applicable",
+      "Include a References or Availability statement if desired",
+      "Ensure all contact information is cleanly formatted and hyperlinks are functional",
+      "Use bullet points for readability and avoid long paragraphs"
+    ],
+    "score": 55
+  },
+  {
+    "_id": "89ujdm90izxksh8jizxwb",
+    "createdAt": "2026-12-08T12:23:01.501Z",
+    "updatedAt": "2026-12-08T12:23:01.501Z",
+    "userId": "bk2v785k3g8mjqu67neiln",
+    "fileName": "Senior-Software-Engineer-CV-Sample.jpg",
+    "missingSections": [
+      "Professional Summary",
+      "Skills"
+    ],
+    "skills": [
+      "Java",
+      "JavaScript",
+      "Oracle",
+      "Android",
+      "PHP",
+      "JSON",
+      "Google Maps",
+      "Analytics",
+      "Push notifications"
+    ],
+    "experienceLevel": "Senior Level",
+    "grammarIssues": [
+      "Spelling errors such as \"Enginner\" instead of \"Engineer\" and \"AFdroid\" instead of \"Android\"",
+      "Unclear and awkward phrasing in the summary (e.g., \"To expose myself to the industrial environment\" and \"fulfill my duties in a best manner that will satisfy myself\")",
+      "Inconsistent capitalization and formatting (e.g., \"SENIOR SOFTWARE ENGINNER\" vs. \"Senior software Enginner\")",
+      "Missing punctuation and spacing issues (e.g., \"Responsive es —————\")",
+      "Redundant or nonsensical phrases (e.g., \"This isan Afdroid mobile application for CEBU Pacific Airlines\")"
+    ],
+    "feedback": [
+      "Rewrite the summary to clearly state your career goals, key strengths, and what you bring to a potential employer; keep it concise and free of typos.",
+      "Add a dedicated Skills section listing all technical proficiencies (languages, frameworks, tools) in bullet form.",
+      "Use action verbs and quantify achievements in the experience section (e.g., \"Reduced load time by 30%\" or \"Led a team of 5 developers\").",
+      "Ensure consistent formatting for dates, job titles, and company names; use a standard date format (e.g., Jun 2017 – Present).",
+      "Proofread the entire document for spelling, grammar, and punctuation errors; consider using a professional resume template to improve readability."
+    ],
+    "score": 35
+  },
+  {
+    "_id": "leell45wterwe9hx0fu",
+    "createdAt": "2026-12-08T12:50:34.250Z",
+    "updatedAt": "2026-12-08T12:50:34.250Z",
+    "userId": "bk2v785k3g8mjqu67neiln",
+    "fileName": "Senior-Software-Engineer-CV-Sample.jpg",
+    "missingSections": [
+      "Professional Summary",
+      "Achievements",
+      "Certifications"
+    ],
+    "skills": [
+      "Java",
+      "JavaScript",
+      "Oracle",
+      "Android",
+      "PHP",
+      "JSON",
+      "Google Maps",
+      "Analytics",
+      "Mobile Development",
+      "Backend Development",
+      "Web Services"
+    ],
+    "experienceLevel": "Senior Level",
+    "grammarIssues": [
+      "Spelling errors: 'ENGINNER' should be 'ENGINEER', 'offcial' should be 'official', 'CEBU' appears inconsistently",
+      "Inconsistent formatting of dates and job titles",
+      "Summary section is poorly written and lacks clarity",
+      "Use of non-standard characters and symbols (e.g., 'e0000', 'XX XN N J')",
+      "Missing punctuation and capitalization in several sentences",
+      "Use of vague phrases like 'to develop desirable attitude' instead of concrete achievements"
+    ],
+    "feedback": [
+      "Reformat the CV into a clean, professional layout with clear section headings",
+      "Replace the narrative summary with a concise professional summary highlighting key strengths and career goals",
+      "Use bullet points for responsibilities and achievements, and quantify results where possible",
+      "Correct all spelling and grammatical errors, and ensure consistent use of tense and terminology",
+      "Add a dedicated Achievements or Certifications section to showcase relevant awards or training",
+      "Include metrics (e.g., reduced load time by 30%) to demonstrate impact",
+      "Ensure contact information is complete and formatted consistently",
+      "Consider adding a portfolio or GitHub link if applicable"
+    ],
+    "score": 60
+  }
+]

@@ -1,0 +1,452 @@
+[
+  {
+    "_id": "l6tqriamzsay1fc9ufzikg",
+    "createdAt": "2026-12-08T03:10:18.665Z",
+    "updatedAt": "2026-12-08T03:10:18.665Z",
+    "userId": "bk2v785k3g8mjqu67neiln",
+    "topic": "Web Development",
+    "question": "What is the Event Loop in JavaScript?",
+    "answer": "csacasas",
+    "evaluation": {
+      "technicalAccuracy": 2,
+      "grammar": 5,
+      "completeness": 2,
+      "feedback": "Your answer is too short. Please provide a detailed response with technical examples.",
+      "confidenceScore": 3
+    },
+    "score": 30,
+    "isVoice": true
+  },
+  {
+    "_id": "eg2xf3fbpswar4l1lk2nzq",
+    "createdAt": "2026-12-08T03:10:31.027Z",
+    "updatedAt": "2026-12-08T03:10:31.027Z",
+    "userId": "bk2v785k3g8mjqu67neiln",
+    "topic": "Web Development",
+    "question": "What is the Event Loop in JavaScript?",
+    "answer": "csacasas",
+    "evaluation": {
+      "technicalAccuracy": 2,
+      "grammar": 5,
+      "completeness": 2,
+      "feedback": "Your answer is too short. Please provide a detailed response with technical examples.",
+      "confidenceScore": 3
+    },
+    "score": 30,
+    "isVoice": true
+  },
+  {
+    "_id": "j0312x402ooi39gf5iop",
+    "createdAt": "2026-12-08T03:10:33.165Z",
+    "updatedAt": "2026-12-08T03:10:33.165Z",
+    "userId": "bk2v785k3g8mjqu67neiln",
+    "topic": "Web Development",
+    "question": "What is the Event Loop in JavaScript?",
+    "answer": "csacasas",
+    "evaluation": {
+      "technicalAccuracy": 2,
+      "grammar": 5,
+      "completeness": 2,
+      "feedback": "Your answer is too short. Please provide a detailed response with technical examples.",
+      "confidenceScore": 3
+    },
+    "score": 30,
+    "isVoice": true
+  },
+  {
+    "_id": "rvuesqvjcg9xahf9gz9kta",
+    "createdAt": "2026-12-08T03:10:51.377Z",
+    "updatedAt": "2026-12-08T03:10:51.377Z",
+    "userId": "bk2v785k3g8mjqu67neiln",
+    "topic": "Web Development",
+    "question": "Explain cross-origin resource sharing (CORS).",
+    "answer": "asvalvalalvmv",
+    "evaluation": {
+      "technicalAccuracy": 2,
+      "grammar": 5,
+      "completeness": 2,
+      "feedback": "Your answer is too short. Please provide a detailed response with technical examples.",
+      "confidenceScore": 3
+    },
+    "score": 30,
+    "isVoice": true
+  },
+  {
+    "_id": "rrvmjd3c0eazcyrw7nx3po",
+    "createdAt": "2026-12-08T03:12:26.746Z",
+    "updatedAt": "2026-12-08T03:12:26.746Z",
+    "userId": "bk2v785k3g8mjqu67neiln",
+    "topic": "Web Development",
+    "question": "What is the Event Loop in JavaScript?",
+    "answer": "The Event Loop is a mechanism in JavaScript that allows JavaScript to handle asynchronous operations without blocking the main thread.\n\nIn simple words, it manages the execution of synchronous and asynchronous code.\n1. Main Components of the Event Loop\n1. Call Stack – Executes synchronous JavaScript code.\n2. Web APIs – Handle asynchronous operations such as setTimeout(), DOM events and network requests.\n3. Callback Queue (Task Queue) – Stores callbacks waiting to be executed.\n4. Microtask Queue – Stores higher-priority callbacks such as Promise callbacks.\n5. Event Loop – Checks whether the Call Stack is empty and moves waiting callbacks into it.",
+    "evaluation": {
+      "technicalAccuracy": 10,
+      "grammar": 10,
+      "completeness": 10,
+      "feedback": "Excellent answer! You mentioned key terms and explained the concepts clearly. To make it perfect, discuss a real-world project example where you applied this.",
+      "confidenceScore": 10
+    },
+    "score": 100,
+    "isVoice": true
+  },
+  {
+    "_id": "92uwr9l5mi8w6p4xpnyuxe",
+    "createdAt": "2026-12-08T11:15:03.290Z",
+    "updatedAt": "2026-12-08T11:15:03.290Z",
+    "userId": "8pib9yl7v495583ruxqyn9",
+    "sessionId": "a4ff7eb2-d130-4833-88e4-94bc6a7fbaa9",
+    "questionId": "ai-what-are-the-key-dif-mxelpol9-1",
+    "topic": "Cyber Security",
+    "question": "What are the key differences between symmetric and asymmetric encryption, and how do these differences influence the choice of algorithm for encrypting data at rest versus data in transit?",
+    "answer": "Symmetric encryption uses one shared secret key for both encryption and decryption, whereas asymmetric encryption uses a mathematically linked key pair (a public key and a private key). In practice, modern systems rarely pick one exclusively—they combine asymmetric encryption for secure key exchange or identity verification with symmetric encryption for fast bulk data protection.",
+    "evaluation": {
+      "technicalAccuracy": 8,
+      "grammar": 9,
+      "completeness": 5,
+      "feedback": "The student correctly identifies the core distinction between symmetric and asymmetric encryption—one shared key versus a public/private key pair—and notes that modern systems typically combine both for efficiency and security. The explanation is technically sound and concise. However, the answer falls short of fully addressing the interview question. It does not discuss how these differences influence algorithm choice for data at rest versus data in transit. For example, symmetric ciphers (like AES) are preferred for bulk data encryption at rest due to speed and low resource usage, while asymmetric ciphers (like RSA or ECC) are often used for key exchange or signing in transit, and then symmetric keys are used for the actual payload. The response would benefit from explicitly linking these characteristics to the specific use cases of data at rest and data in transit, perhaps mentioning performance, key management, and regulatory considerations. Additionally, a brief mention of hybrid encryption schemes (e.g., TLS) would strengthen the answer. Overall, the student demonstrates a solid grasp of the fundamentals but needs to expand on application context to fully satisfy the question.",
+      "confidenceScore": 7
+    },
+    "score": 73,
+    "isVoice": true
+  },
+  {
+    "_id": "wq6nn9ncn8exlo6sechph",
+    "createdAt": "2026-12-08T11:19:21.330Z",
+    "updatedAt": "2026-12-08T11:19:21.330Z",
+    "userId": "8pib9yl7v495583ruxqyn9",
+    "sessionId": "a4ff7eb2-d130-4833-88e4-94bc6a7fbaa9",
+    "questionId": "ai-how-would-you-design-mxelpol9-2",
+    "topic": "Cyber Security",
+    "question": "How would you design a secure authentication system for a microservices architecture that requires high availability and scalability while preventing credential stuffing attacks?",
+    "answer": "To build a microservices authentication system that scales horizontally, stays highly available, and blocks credential stuffing (automated testing of breached username-password pairs), separate identity & token issuance from request validation and layer multi-dimensional risk controls at the edge.",
+    "evaluation": {
+      "technicalAccuracy": 5,
+      "grammar": 8,
+      "completeness": 3,
+      "feedback": "The student’s answer touches on a few key concepts for building a secure, scalable authentication system—namely horizontal scaling, high availability, separation of identity/token issuance from request validation, and multi‑dimensional risk controls at the edge. However, the response is very high‑level and omits many critical details that would be expected in a robust design. For example, it does not mention specific protocols (OAuth 2.0, OpenID Connect), token formats (JWT), secure storage of credentials (hashing with Argon2 or bcrypt, salted salts), distributed session or token revocation strategies, or how to implement rate limiting, CAPTCHA, or multi‑factor authentication to mitigate credential stuffing. It also does not discuss how to handle cross‑service communication securely (mutual TLS, service meshes), how to monitor and alert on suspicious activity, or how to ensure that the risk controls at the edge are synchronized with backend services. The grammar is generally fine, though the sentence is long and could be broken into clearer points. Overall, the answer shows an awareness of some architectural principles but lacks depth and completeness for a production‑ready solution.\n\nTo improve:\n1. Start with an overview of the authentication flow (user login, token issuance, token validation).\n2. Specify the protocols and token types you would use.\n3. Detail how you would store and protect credentials (hashing, key management).\n4. Explain how you would scale the identity provider (stateless JWT vs stateful session store, clustering, load balancing).\n5. Describe edge‑level defenses: rate limiting, adaptive throttling, device fingerprinting, CAPTCHA, and how these feed into a risk engine.\n6. Include MFA and passwordless options.\n7. Discuss monitoring, anomaly detection, and incident response.\n8. Address how you would handle token revocation and distributed denial‑of‑service protection.\n\nDoing so will demonstrate a comprehensive understanding of secure, scalable authentication in a microservices context and a concrete plan to prevent credential stuffing attacks.",
+      "confidenceScore": 4
+    },
+    "score": 53,
+    "isVoice": true
+  },
+  {
+    "_id": "c1p10d652dumz502kjthh",
+    "createdAt": "2026-12-08T11:26:07.940Z",
+    "updatedAt": "2026-12-08T11:26:07.940Z",
+    "userId": "8pib9yl7v495583ruxqyn9",
+    "sessionId": "a4ff7eb2-d130-4833-88e4-94bc6a7fbaa9",
+    "questionId": "ai-describe-the-steps-y-mxelpola-3",
+    "topic": "Cyber Security",
+    "question": "Describe the steps you would take to architect a multi-tier web application that can scale horizontally yet maintain secure communication between services, including considerations for zero-trust principles.",
+    "answer": "To build a horizontally scalable multi-tier web application with zero-trust security, separate concerns across distinct tiers, keep compute instances stateless so they scale out cleanly, and verify every service-to-service connection rather than trusting internal network placement.",
+    "evaluation": {
+      "technicalAccuracy": 7,
+      "grammar": 9,
+      "completeness": 3,
+      "feedback": "The student correctly identifies key high-level principles for a horizontally scalable, zero‑trust architecture: stateless compute, tier separation, and verifying every service‑to‑service connection. However, the answer is very brief and omits many critical components that interviewers typically expect. For a complete architecture you would need to discuss load balancers or ingress controllers, API gateways, service meshes (e.g., Istio or Linkerd) for mutual TLS, identity‑and‑access‑management (IAM) or OAuth/OIDC for authentication, network segmentation (e.g., VPCs, subnets, security groups), encryption at rest and in transit, secrets management (e.g., Vault, AWS Secrets Manager), continuous monitoring, logging, and automated policy enforcement. Additionally, you should mention how to handle scaling (auto‑scaling groups, Kubernetes horizontal pod autoscaler), health checks, and graceful degradation. The grammar is solid, but the content lacks depth. To improve, expand on each tier (frontend, API, business logic, data), detail how zero‑trust is enforced at each layer, and include specific technologies and best practices. The confidence score reflects a moderate level of certainty in the answer, but the missing details reduce overall confidence.",
+      "confidenceScore": 7
+    },
+    "score": 63,
+    "isVoice": true
+  },
+  {
+    "_id": "k5n8lat9xrl0cn94cx1c9j9",
+    "createdAt": "2026-12-08T11:26:39.887Z",
+    "updatedAt": "2026-12-08T11:26:39.887Z",
+    "userId": "8pib9yl7v495583ruxqyn9",
+    "sessionId": "a4ff7eb2-d130-4833-88e4-94bc6a7fbaa9",
+    "questionId": "ai-during-a-breach-inve-mxelpola-4",
+    "topic": "Cyber Security",
+    "question": "During a breach investigation, you discover anomalous outbound traffic from a database server. What logs and forensic techniques would you examine to identify the source of the exfiltration?",
+    "answer": "To pinpoint the source of anomalous outbound traffic from a database server, correlate network telemetry, database audit records, and host/process artifacts around the exfiltration window.",
+    "evaluation": {
+      "technicalAccuracy": 6,
+      "grammar": 9,
+      "completeness": 3,
+      "feedback": "The student’s answer correctly identifies the importance of correlating network telemetry, database audit records, and host/process artifacts to investigate anomalous outbound traffic. However, it lacks specific detail on which logs to review (e.g., firewall logs, IDS/IPS alerts, NetFlow, DNS logs, system event logs, database query logs, and application logs) and which forensic techniques to apply (e.g., packet capture analysis, timeline reconstruction, memory forensics, process injection detection, file integrity monitoring, and user activity logs). The response is concise but insufficient for a thorough investigation. Improving the answer would involve listing concrete log sources and forensic methods, explaining how they interrelate, and providing a step‑by‑step investigative approach. Grammar is clear and concise, but the answer is too brief to fully satisfy the question’s requirements.",
+      "confidenceScore": 5
+    },
+    "score": 60,
+    "isVoice": true
+  },
+  {
+    "_id": "id85y2dj2xk8hqsv21vgi",
+    "createdAt": "2026-12-08T11:27:02.226Z",
+    "updatedAt": "2026-12-08T11:27:02.226Z",
+    "userId": "8pib9yl7v495583ruxqyn9",
+    "sessionId": "a4ff7eb2-d130-4833-88e4-94bc6a7fbaa9",
+    "questionId": "ai-explain-how-you-woul-mxelpola-5",
+    "topic": "Cyber Security",
+    "question": "Explain how you would implement a disaster recovery plan for a critical security service, ensuring minimal downtime and data loss in the event of a regional outage.",
+    "answer": "To protect a critical security service (such as identity/token issuance, KMS/secrets signing, or policy enforcement) against a regional outage with near-zero downtime and minimal data loss, deploy an active-active multi-region architecture with synchronous/low-latency state replication where safe and deterministic failover when trade-offs occu",
+    "evaluation": {
+      "technicalAccuracy": 4,
+      "grammar": 3,
+      "completeness": 2,
+      "feedback": "The student starts by identifying a few critical security services and mentions an active‑active multi‑region approach with synchronous replication, which is a solid high‑level strategy for minimizing downtime and data loss. However, the answer is abruptly cut off, leaving out essential details such as how to handle state consistency, failover procedures, backup and restore mechanisms, monitoring, testing, and the specific trade‑offs involved (e.g., latency vs. consistency). The response also lacks discussion of disaster recovery concepts like RTO/RPO, recovery sites, data center design, and compliance requirements. Grammatically, the sentence is incomplete and contains a typo (“occu” instead of “occur”), making it difficult to fully assess. To strengthen the answer, the student should: 1) explain the architecture in more depth, including data replication strategy (synchronous vs. asynchronous), load balancing, and health checks; 2) describe failover logic and how the system detects and recovers from a regional outage; 3) outline backup, snapshot, and point‑in‑time recovery procedures; 4) discuss testing (drills, chaos engineering) and monitoring; 5) address security controls (encryption, access controls, audit logs) that remain in place during failover; and 6) tie everything back to business metrics (RTO, RPO). Overall, the answer shows a good starting point but needs significant expansion and clarity.",
+      "confidenceScore": 4
+    },
+    "score": 30,
+    "isVoice": true
+  },
+  {
+    "_id": "1ywxlh0d8wcm17csaeurq9",
+    "createdAt": "2026-12-08T11:28:13.032Z",
+    "updatedAt": "2026-12-08T11:28:13.032Z",
+    "userId": "8pib9yl7v495583ruxqyn9",
+    "sessionId": "a4ff7eb2-d130-4833-88e4-94bc6a7fbaa9",
+    "questionId": "ai-what-performance-tun-mxelpola-6",
+    "topic": "Cyber Security",
+    "question": "What performance tuning techniques can you apply to a web application firewall without compromising its ability to detect sophisticated threat vectors?",
+    "answer": "To tune a Web Application Firewall (WAF) for low latency and high throughput without losing detection depth against sophisticated attacks (such as obfuscated SQLi/XSS, SSRF, API abuse, or HTTP smuggling), cut wasted inspection work on known-safe or irrelevant traffic while preserving full deep inspection on dynamic, high-risk payloads.",
+    "evaluation": {
+      "technicalAccuracy": 7,
+      "grammar": 8,
+      "completeness": 4,
+      "feedback": "The student’s answer captures a key principle of WAF performance tuning: reducing inspection overhead on low‑risk traffic while keeping full scrutiny for high‑risk payloads. This is technically sound and reflects a common strategy (e.g., rule whitelisting, traffic classification, or selective deep‑inspection). However, the response is quite brief and lacks concrete techniques that interviewers typically expect. For a more complete answer you could mention:\n\n1. **Rule optimization** – ordering rules to evaluate the most common, low‑risk patterns first, and using short‑circuit logic to stop further checks when a match is found.\n2. **Caching and pre‑processing** – storing the results of expensive checks (e.g., regex or pattern matching) for repeated requests, or using a lightweight pre‑filter to discard benign traffic.\n3. **Hardware acceleration** – leveraging GPUs or FPGAs for compute‑heavy tasks like deep packet inspection.\n4. **Dynamic rule loading** – enabling or disabling rules based on real‑time threat intelligence to avoid unnecessary checks.\n5. **Load balancing and scaling** – distributing WAF instances across multiple nodes or using a CDN to offload static content.\n6. **Statistical or ML‑based heuristics** – flagging only traffic that deviates from normal patterns, thereby reducing the number of full inspections.\n\nGrammar-wise, the sentence is mostly correct but could be clearer if broken into shorter clauses. Completeness is low because the answer does not enumerate specific tuning methods or discuss trade‑offs (e.g., the risk of false negatives when skipping checks). Overall, the answer shows a good high‑level idea but would benefit from more detail and concrete examples.",
+      "confidenceScore": 9
+    },
+    "score": 63,
+    "isVoice": true
+  },
+  {
+    "_id": "rz4xtrqzap9lqiqkznxtq",
+    "createdAt": "2026-12-08T11:29:13.727Z",
+    "updatedAt": "2026-12-08T11:29:13.727Z",
+    "userId": "8pib9yl7v495583ruxqyn9",
+    "sessionId": "a4ff7eb2-d130-4833-88e4-94bc6a7fbaa9",
+    "questionId": "ai-how-would-you-protec-mxelpolb-7",
+    "topic": "Cyber Security",
+    "question": "How would you protect a system against side-channel timing attacks when implementing cryptographic routines in a shared cloud environment?",
+    "answer": "To protect cryptographic routines against side-channel timing attacks in a shared cloud environment, prevent secret-dependent execution time and microarchitectural contention, and isolate sensitive keys and operations from co-resident tenants.",
+    "evaluation": {
+      "technicalAccuracy": 7,
+      "grammar": 8,
+      "completeness": 4,
+      "feedback": "The student correctly identifies key concepts for mitigating side‑channel timing attacks—namely, eliminating secret‑dependent execution time, addressing microarchitectural contention, and isolating sensitive operations from co‑resident tenants. These are solid foundational ideas. However, the answer is quite terse and lacks depth. It would benefit from mentioning specific techniques such as constant‑time cryptographic implementations, cache‑partitioning or flushing, use of dedicated CPU cores or isolated instances, hardware enclaves (e.g., Intel SGX), and microcode or OS‑level mitigations. Additionally, discussing how to handle shared resources in a cloud environment (e.g., using virtualization features, secure enclaves, or dedicated hardware) would demonstrate a more comprehensive understanding. The grammar is generally correct, though the sentence structure could be clearer. Overall, the response shows a good grasp of the main concepts but needs more detail to be considered complete.",
+      "confidenceScore": 8
+    },
+    "score": 63,
+    "isVoice": true
+  },
+  {
+    "_id": "w7mjeilgdcm95joygejklw",
+    "createdAt": "2026-12-08T11:29:39.312Z",
+    "updatedAt": "2026-12-08T11:29:39.312Z",
+    "userId": "8pib9yl7v495583ruxqyn9",
+    "sessionId": "a4ff7eb2-d130-4833-88e4-94bc6a7fbaa9",
+    "questionId": "ai-outline-the-best-pra-mxelpolc-8",
+    "topic": "Cyber Security",
+    "question": "Outline the best practices for integrating security into a continuous integration/continuous deployment pipeline, focusing on automated vulnerability scanning and code review.",
+    "answer": "To embed security into a CI/CD pipeline without slowing delivery, run fast, targeted checks on every commit and pull request, pair automated vulnerability scanning with structured security code review, and enforce policy gates and signed artifacts before deployment.",
+    "evaluation": {
+      "technicalAccuracy": 7,
+      "grammar": 9,
+      "completeness": 5,
+      "feedback": "The student’s answer correctly identifies key high‑level concepts—fast, targeted checks, automated vulnerability scanning, structured security code review, policy gates, and signed artifacts. These are all valid best practices for integrating security into a CI/CD pipeline. However, the response lacks depth and specificity. It does not mention the types of scans (SAST, DAST, SCA, secret scanning), the tools or integrations that could be used, how to configure thresholds or fail conditions, or how to incorporate security into different stages of the pipeline (build, test, deploy). It also omits discussion of continuous monitoring, incident response, and how to maintain velocity while enforcing security gates. For a more complete answer, include concrete examples of tools, explain how to automate scans on every commit or PR, describe the review process (e.g., security checklist, automated code analysis reports), and outline how policy gates and artifact signing are implemented in practice. The grammar is clear and concise, but the answer would benefit from a few more details to demonstrate a deeper understanding of the topic.",
+      "confidenceScore": 7
+    },
+    "score": 70,
+    "isVoice": true
+  },
+  {
+    "_id": "6y40ifcevv77s2jfxqdgor",
+    "createdAt": "2026-12-08T11:31:50.155Z",
+    "updatedAt": "2026-12-08T11:31:50.155Z",
+    "userId": "8pib9yl7v495583ruxqyn9",
+    "sessionId": "a4ff7eb2-d130-4833-88e4-94bc6a7fbaa9",
+    "questionId": "ai-in-a-scenario-where-mxelpolc-9",
+    "topic": "Cyber Security",
+    "question": "In a scenario where users require single sign-on across multiple legacy applications, what trade-offs might you encounter between user convenience and security, and how would you mitigate potential risks?",
+    "answer": "Adding Single Sign-On (SSO) across legacy applications boosts usability and cuts password fatigue, but creates a single high-value identity hub and forces integration with older apps that may not natively support modern protocols (OIDC/SAML 2.0), weak session handling, or fine-grained permissions.",
+    "evaluation": {
+      "technicalAccuracy": 8,
+      "grammar": 7,
+      "completeness": 4,
+      "feedback": "The student correctly identifies the core trade‑off between user convenience and security when implementing SSO across legacy applications. They note that while SSO reduces password fatigue and improves usability, it also introduces a single high‑value identity hub and can expose legacy apps that lack modern authentication protocols (OIDC/SAML 2.0), weak session handling, or fine‑grained permissions. This demonstrates a solid grasp of the risk landscape.\n\nHowever, the answer falls short in several areas:\n1. **Mitigation Strategies** – The question explicitly asks how to mitigate the identified risks, but the response stops short of proposing concrete controls. A strong answer would discuss measures such as multi‑factor authentication, short token lifetimes, session timeouts, continuous monitoring, and the use of an identity gateway or proxy to translate legacy protocols.\n2. **Depth of Analysis** – While the trade‑offs are mentioned, the answer could elaborate on how each risk manifests (e.g., a compromised SSO token could grant access to all integrated apps) and why it matters.\n3. **Structure and Clarity** – The single sentence is a bit dense. Breaking it into clear points or a bullet list would improve readability.\n4. **Grammar and Punctuation** – Minor issues such as the missing comma before “or fine‑grained permissions” and the overall run‑on structure could be cleaned up.\n\n**Recommendations for improvement**:\n- Start with a concise summary of the convenience vs. security trade‑off.\n- List the specific risks introduced by SSO in legacy environments.\n- For each risk, provide at least one mitigation tactic (e.g., MFA, token binding, least‑privilege access, audit logging).\n- End with a brief note on how to balance these controls against user experience (e.g., adaptive authentication).\n- Use clear, separate sentences or bullet points to enhance readability.\n\nBy addressing these points, the answer would demonstrate not only awareness of the trade‑offs but also a practical approach to securing the SSO implementation.",
+      "confidenceScore": 6
+    },
+    "score": 63,
+    "isVoice": true
+  },
+  {
+    "_id": "i0grzhvii1nlw00h6y136f",
+    "createdAt": "2026-12-08T11:32:29.365Z",
+    "updatedAt": "2026-12-08T11:32:29.366Z",
+    "userId": "8pib9yl7v495583ruxqyn9",
+    "sessionId": "a4ff7eb2-d130-4833-88e4-94bc6a7fbaa9",
+    "questionId": "ai-describe-a-methodolo-mxelpolc-10",
+    "topic": "Cyber Security",
+    "question": "Describe a methodology for conducting a threat modeling exercise for a new mobile banking app, including identifying assets, threat agents, and mitigations.",
+    "answer": "To run an effective threat modeling exercise for a new mobile banking app, combine system/data-flow decomposition with structured threat enumeration (such as STRIDE and OWASP Mobile Top 10), prioritize risks by exploitability and financial/regulatory impact, and tie every risk to concrete mitigations and verification tests.",
+    "evaluation": {
+      "technicalAccuracy": 8,
+      "grammar": 9,
+      "completeness": 6,
+      "feedback": "The student’s response captures key elements of a threat modeling exercise—system/data‑flow decomposition, structured threat enumeration (STRIDE, OWASP Mobile Top 10), risk prioritization, and linking risks to mitigations and tests. This demonstrates a solid grasp of the overall methodology. However, the answer is somewhat high‑level and omits explicit discussion of identifying critical assets (e.g., user credentials, transaction data, device state), enumerating threat agents (e.g., malicious insiders, external attackers, compromised devices), and detailing specific mitigations (e.g., secure storage, code obfuscation, network encryption). Including these details would strengthen the completeness and practical applicability of the response. The grammar is clear and concise, and the tone is confident yet not overbearing. To improve, the student could expand on each step with concrete examples relevant to a mobile banking context.",
+      "confidenceScore": 8
+    },
+    "score": 77,
+    "isVoice": true
+  },
+  {
+    "_id": "dmc825kmhp5rkkqcy7fdmn",
+    "createdAt": "2026-12-08T11:37:31.299Z",
+    "updatedAt": "2026-12-08T11:37:31.299Z",
+    "userId": "49a2wv02nwo7g5ocjbatqp",
+    "sessionId": "3bd307c2-21ef-46bb-9c20-02f2149d0978",
+    "questionId": "ai-explain-the-differen-mxemk5eu-1",
+    "topic": "Software Engineering",
+    "question": "Explain the difference between a stack and a heap, and give an example scenario where each would be the optimal memory allocation strategy.",
+    "answer": "jhfgasfai",
+    "evaluation": {
+      "technicalAccuracy": 1,
+      "grammar": 1,
+      "completeness": 1,
+      "feedback": "The response \"jhfgasfai\" does not address the question at all. It contains no explanation of stack versus heap, no definition of either memory area, and no example scenarios. As a result, the answer is technically incorrect, grammatically meaningless, and incomplete. To improve, review the concepts of stack and heap memory: the stack is a LIFO region used for automatic (local) variables and function call management, while the heap is a dynamic region used for objects whose lifetime is not tied to a single function call. Provide a clear definition of each, contrast their allocation/deallocation mechanisms, and give concrete examples—such as using the stack for small, short‑lived buffers and the heap for large, long‑lived data structures like linked lists or dynamic arrays. Also ensure proper grammar and structure in your answer.",
+      "confidenceScore": 1
+    },
+    "score": 10,
+    "isVoice": true
+  },
+  {
+    "_id": "cuev0l0s7s5vf0g8tt0k4i",
+    "createdAt": "2026-12-08T12:04:44.778Z",
+    "updatedAt": "2026-12-08T12:04:44.778Z",
+    "userId": "bk2v785k3g8mjqu67neiln",
+    "sessionId": "02a6f7cb-7538-4d78-a134-1702d000a943",
+    "questionId": "ai-describe-how-you-wou-mxenj6o0-1",
+    "topic": "Web Development",
+    "question": "Describe how you would design a stateless RESTful API that supports both paginated and full data retrieval, including considerations for performance and client flexibility.",
+    "answer": "afagfafas",
+    "evaluation": {
+      "technicalAccuracy": 1,
+      "grammar": 1,
+      "completeness": 1,
+      "feedback": "The response \"afagfafas\" does not address the interview question at all. It lacks any discussion of stateless RESTful design principles, pagination mechanisms, full data retrieval strategies, or performance and client‑flexibility considerations. A complete answer should explain how to keep the API stateless (e.g., no server‑side session, use of HTTP headers, tokens), describe pagination options such as offset/limit or cursor‑based paging, how to expose an endpoint that can return all records (with caution around large payloads), and discuss performance optimizations like caching, compression, indexing, and efficient query design. It should also cover client flexibility features such as query parameters for filtering, sorting, field selection, and possibly HATEOAS links. The current answer is essentially meaningless, so it scores very low on all criteria.",
+      "confidenceScore": 1
+    },
+    "score": 10,
+    "isVoice": true
+  },
+  {
+    "_id": "lx4jk3160iixeiq2w5fayj",
+    "createdAt": "2026-12-08T12:10:22.858Z",
+    "updatedAt": "2026-12-08T12:10:22.858Z",
+    "userId": "bk2v785k3g8mjqu67neiln",
+    "sessionId": "8eb42928-5eab-4386-8421-537077e036bd",
+    "questionId": "ai-when-a-load-balancer-mxenqakx-4",
+    "topic": "Networking",
+    "question": "When a load balancer fails, what mechanisms can be employed to automatically shift traffic to healthy backend instances without affecting user experience?",
+    "answer": "affs",
+    "evaluation": {
+      "technicalAccuracy": 1,
+      "grammar": 1,
+      "completeness": 1,
+      "feedback": "The answer \"affs\" does not address the question at all. It lacks any explanation of load balancer failover mechanisms such as health checks, automatic failover, session persistence, DNS failover, or active‑active/active‑standby configurations. It also contains no grammatical structure beyond a single string of characters. A complete answer should describe how health probes detect unhealthy backends, how the load balancer reroutes traffic, and how to maintain user experience with sticky sessions or session replication. The response should be clear, concise, and technically accurate.",
+      "confidenceScore": 2
+    },
+    "score": 10,
+    "isVoice": true
+  },
+  {
+    "_id": "265pxwfwscqjt5kommogym",
+    "createdAt": "2026-12-08T12:10:30.470Z",
+    "updatedAt": "2026-12-08T12:10:30.470Z",
+    "userId": "bk2v785k3g8mjqu67neiln",
+    "sessionId": "8eb42928-5eab-4386-8421-537077e036bd",
+    "questionId": "ai-a-client-reports-int-mxenqakx-5",
+    "topic": "Networking",
+    "question": "A client reports intermittent packet loss between two data centers; outline a step-by-step troubleshooting process to identify the root cause using tools like traceroute, ping, and packet captures.",
+    "answer": "safafsdghdf",
+    "evaluation": {
+      "technicalAccuracy": 1,
+      "grammar": 1,
+      "completeness": 1,
+      "feedback": "The response \"safafsdghdf\" does not address the interview question at all. It lacks any mention of troubleshooting steps, tools, or methodology. A proper answer should outline a systematic approach: start with verifying connectivity using ping, use traceroute to locate where packet loss occurs, examine link utilization and error counters on routers/switches, capture traffic with tcpdump or Wireshark to analyze packet loss patterns, check for MTU mismatches, review routing protocols and BGP sessions, inspect physical layer for errors, and correlate findings with network topology. The answer also needs to be well-structured, use correct terminology, and demonstrate an understanding of how each tool contributes to diagnosing the issue. The current answer provides no technical content, no grammar, and no completeness. Future responses should include clear, step-by-step instructions and demonstrate knowledge of network troubleshooting concepts.",
+      "confidenceScore": 2
+    },
+    "score": 10,
+    "isVoice": true
+  },
+  {
+    "_id": "881p3u0oqdb7kc8k0755q",
+    "createdAt": "2026-12-08T12:23:25.708Z",
+    "updatedAt": "2026-12-08T12:23:25.708Z",
+    "userId": "bk2v785k3g8mjqu67neiln",
+    "sessionId": "41061b9b-25de-44b5-9b9d-e586e1674444",
+    "questionId": "ai-describe-how-you-wou-mxeo71fs-2",
+    "topic": "Software Engineering",
+    "question": "Describe how you would design a URL shortening service that can handle millions of requests per day, ensuring high availability and low latency.",
+    "answer": "sgsgsg",
+    "evaluation": {
+      "technicalAccuracy": 1,
+      "grammar": 1,
+      "completeness": 1,
+      "feedback": "The response \"sgsgsg\" does not address the question at all. It lacks any discussion of architecture, data storage, scaling, routing, or high‑availability strategies. A complete answer should cover key components such as a load‑balanced front‑end, a fast key‑value store for URL mappings, a deterministic or random ID generation scheme, caching layers, database sharding or replication, monitoring, and fault tolerance. Additionally, the answer should mention how to handle millions of requests per day, ensuring low latency and high availability. The current answer also contains no grammar or structure, making it impossible to evaluate technical content. Please provide a detailed design that touches on these points.",
+      "confidenceScore": 1
+    },
+    "score": 10,
+    "isVoice": true
+  },
+  {
+    "_id": "ywx0yg2k4fw7kswl937eb",
+    "createdAt": "2026-12-08T12:50:57.096Z",
+    "updatedAt": "2026-12-08T12:50:57.096Z",
+    "userId": "bk2v785k3g8mjqu67neiln",
+    "sessionId": "792d834d-06dc-4138-a1ba-c7e794fe9e64",
+    "questionId": "ai-what-strategies-woul-mxep6j37-5",
+    "topic": "Software Engineering",
+    "question": "What strategies would you use to detect and recover from a silent disk failure in a distributed storage cluster without data loss?",
+    "answer": "dasd",
+    "evaluation": {
+      "technicalAccuracy": 1,
+      "grammar": 1,
+      "completeness": 1,
+      "feedback": "The response \"dasd\" does not address the interview question at all. A proper answer should discuss concrete strategies for detecting silent disk failures—such as regular health checks, SMART monitoring, parity checks, or using distributed consensus protocols—and recovery mechanisms like automatic failover, data replication, rebuild processes, and ensuring data consistency across the cluster. Additionally, you should mention the importance of monitoring metrics, alerting, and testing recovery procedures. The answer lacks any technical detail, context, or depth, making it incomplete and inaccurate.",
+      "confidenceScore": 2
+    },
+    "score": 10,
+    "isVoice": true
+  },
+  {
+    "_id": "dhv9gjunt56b9yjsazbzs",
+    "createdAt": "2026-12-08T12:51:04.777Z",
+    "updatedAt": "2026-12-08T12:51:04.777Z",
+    "userId": "bk2v785k3g8mjqu67neiln",
+    "sessionId": "792d834d-06dc-4138-a1ba-c7e794fe9e64",
+    "questionId": "ai-in-designing-a-pagin-mxep6j39-7",
+    "topic": "Software Engineering",
+    "question": "In designing a pagination API, what edge cases must you consider to ensure consistency when the underlying data changes rapidly?",
+    "answer": "dgsfds",
+    "evaluation": {
+      "technicalAccuracy": 1,
+      "grammar": 1,
+      "completeness": 1,
+      "feedback": "The answer \"dgsfds\" does not address the question at all. It contains no meaningful content, so it fails on all fronts: technical accuracy, grammar, and completeness. A proper response should discuss specific pagination edge cases such as handling items added or removed between requests, ensuring stable cursors, dealing with duplicate or missing IDs, and maintaining consistent page sizes. It should also mention strategies like using stable ordering, versioning data snapshots, or including timestamps to mitigate race conditions. The student should provide a clear, structured explanation and demonstrate awareness of the challenges that arise when the underlying dataset changes rapidly.",
+      "confidenceScore": 1
+    },
+    "score": 10,
+    "isVoice": true
+  },
+  {
+    "_id": "xqgal80wr3nmvtu4jg4s6a",
+    "createdAt": "2026-12-08T13:27:40.766Z",
+    "updatedAt": "2026-12-08T13:27:40.766Z",
+    "userId": "bk2v785k3g8mjqu67neiln",
+    "sessionId": "1f2c7342-b265-4951-83c2-8acbbeeaf567",
+    "questionId": "ai-in-a-distributed-map-mxeqg867-7",
+    "topic": "Software Engineering",
+    "question": "In a distributed map‐reduce job, how would you address data skew when one key dominates the dataset, and what impact does this have on job completion time?",
+    "answer": "When one key dominates a dataset in a distributed MapReduce job, data skew occurs during the shuffle and reduce phases. Because MapReduce groups all values sharing the same key and routes them to a single reducer, the reducer handling the hot key receives vastly more data and compute work than all other reducers.",
+    "evaluation": {
+      "technicalAccuracy": 6,
+      "grammar": 9,
+      "completeness": 2,
+      "feedback": "The student correctly identifies the core issue of data skew in MapReduce: a single key (the hot key) causes a reducer to receive a disproportionately large amount of data, which can become a bottleneck. This explanation demonstrates a solid grasp of the mechanics of the shuffle and reduce phases. However, the answer stops short of addressing the two key parts of the interview question: 1) how to mitigate or solve the skew, and 2) how the skew impacts job completion time.  \n\nTo improve the response, the student should discuss practical mitigation strategies such as:\n- **Key salting**: prepend a random prefix to the key to spread the load across multiple reducers, then combine results in a second reduce phase.\n- **Custom partitioners**: route heavy keys to multiple reducers or use a more sophisticated partitioning scheme.\n- **Dynamic scaling**: allocate more reducers or resources to the hot key.\n- **Pre‑aggregation**: reduce the amount of data that needs to be shuffled for the hot key.\n\nThey should also explain the performance impact: a skewed key can cause one reducer to run significantly longer than others, making the job finish time determined by that slowest reducer (the “straggler” problem). This can lead to wasted cluster resources and longer overall job latency. \n\nIn terms of style, the answer is concise and grammatically correct, but it lacks the depth expected for a technical interview. Adding concrete solutions and discussing the time‑impact would elevate the response from a partial understanding to a comprehensive answer.",
+      "confidenceScore": 5
+    },
+    "score": 57,
+    "isVoice": true
+  }
+]
